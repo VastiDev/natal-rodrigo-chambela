@@ -34,7 +34,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #foto::after{content:'';position:absolute;inset:0;background:linear-gradient(#0000 45%,#0a0c30e6 84%,#0a0c30);-webkit-mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000);mask:linear-gradient(90deg,#0000,#000 16%,#000 84%,#0000)}
 .assin{display:block;width:min(62vw,270px);height:auto}
 #capa{position:absolute;left:0;right:0;top:48.5vh;display:flex;flex-direction:column;align-items:center;padding:0 16px}
-#abrir b{font-size:clamp(23px,6.4vw,29px);font-weight:500;line-height:1.15;color:var(--creme);margin-top:4px;text-wrap:balance}
+#abrir b{font-size:min(6.4vw,3.7vh,29px);font-weight:500;line-height:1.15;color:var(--creme);margin-top:4px;text-wrap:balance}
 #abrir>span{position:absolute;left:50%;bottom:clamp(20px,4.4vh,44px);translate:-50% 0;white-space:nowrap;font-size:23px;padding:9px 30px 12px;border:1px solid #efc979b0;border-radius:99px;background:#0a0c30c8;animation:pulsa 2.2s ease-in-out infinite}
 @keyframes pulsa{50%{transform:scale(1.05)}}
 
@@ -81,8 +81,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media(min-aspect-ratio:1/1) and (max-height:480px){#msg h1{font-size:52px}#msg p{font-size:18px}#msg .nome{margin-top:6px;font-size:24px}#msg small{font-size:15px}}
 @media(max-aspect-ratio:1/1) and (max-height:700px){#msg h1{font-size:50px}#msg p{font-size:18px}#msg .nome{font-size:25px;margin-top:6px}#msg small{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.assin{width:auto!important;font:400 clamp(44px,12.6vw,58px)/1 "Allura",cursive;color:var(--ouro);white-space:nowrap;margin:0!important}
-#capa i{font-style:normal;font-size:clamp(16px,4.5vw,20px);color:var(--ouro);line-height:1.2}
+.assin{width:auto!important;font:400 min(12.6vw,6.6vh,58px)/1 "Allura",cursive;color:var(--ouro);white-space:nowrap;margin:0!important}
+#capa i{font-style:normal;font-size:min(4.5vw,2.6vh,20px);color:var(--ouro);line-height:1.2}
 #capa{top:46.5vh}#abrir b{margin-top:7px}
 #foto{width:min(100vw,47vh);max-height:none;-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
 #foto::after{background:linear-gradient(#0000 78%,#0a0c30cc)}
